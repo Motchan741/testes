@@ -1,7 +1,5 @@
----
-- name: Ping Test
-  hosts: all
+- hosts: all
   gather_facts: false
   tasks:
     - name: Execute ping module
-      ansible.builtin.ping:
+      ping:
